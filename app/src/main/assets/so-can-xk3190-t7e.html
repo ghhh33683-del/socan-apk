@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>So Can XK3190-T7E</title>
+  <style>
+    body { font-family: sans-serif; padding: 16px; }
+    button { padding: 10px 16px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h3>XK3190-T7E WebView OK</h3>
+  <p>Số phiếu test: <strong id="count">0</strong></p>
+  <button onclick="addTicket()">Thêm phiếu test</button>
+  <script>
+    const el = document.getElementById('count');
+    let n = Number(localStorage.getItem('t7e_test_count') || 0);
+    el.textContent = n;
+    function addTicket() {
+      n += 1;
+      localStorage.setItem('t7e_test_count', String(n));
+      el.textContent = n;
+    }
+  </script>
+</body>
+</html>
